@@ -67,12 +67,12 @@ Hi! I'm **Nazri**, a student passionate about **Web Development**, **AI**, and *
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=FastedNgoding&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FastedNgoding&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=NazriOne&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NazriOne&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
   <br /><br />
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FastedNgoding&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nazrione&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
   <br /><br />
 
