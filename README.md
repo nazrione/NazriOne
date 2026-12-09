@@ -4,6 +4,13 @@
 
 <div align="center">
 
+<iframe 
+  src="https://fastedngoding.github.io/threejs-robot-embed/models/"
+  width="100%" 
+  height="500" 
+  style="border: none;">
+</iframe>
+
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090D16,50:0F172A,100:1E293B&height=160&section=header&text=NAZRIONE&fontSize=42&fontColor=38BDF8&animation=fadeIn&desc=Web%20Development%20%7C%20AI%20%7C%20Interactive%20Programming&descAlign=50&descAlignY=72&descSize=16" alt="NazriOne Banner" />
 
   <br />
