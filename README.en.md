@@ -4,7 +4,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090D16,50:0F172A,100:1E293B&height=160&section=header&text=FASTEDNGODING&fontSize=42&fontColor=38BDF8&animation=fadeIn&desc=Web%20Development%20%7C%20AI%20%7C%20Interactive%20Programming&descAlign=50&descAlignY=72&descSize=16" alt="FastedNgoding Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090D16,50:0F172A,100:1E293B&height=160&section=header&text=NAZRIONE&fontSize=42&fontColor=38BDF8&animation=fadeIn&desc=Web%20Development%20%7C%20AI%20%7C%20Interactive%20Programming&descAlign=50&descAlignY=72&descSize=16" alt="NazriOne Banner" />
 
   <br />
 
